@@ -24,6 +24,14 @@ cd ..
 
 tmpfile=$(mktemp)
 (cd disposable && uv sync -qq)
+
+# Migrate the persistent local history DB to DuckDB 2 storage format.
+# Idempotent no-op once migrated; failure must not abort the run since
+# DuckDB 2 reads and writes unmigrated v1 files fine.
+if [ -f history.duckdb ]; then
+    uv --project disposable run python -m disposablehosts.migrate_history history.duckdb || echo "warning: history storage migration failed; continuing"
+fi
+
 uv --project disposable run ./disposable/.generate --dedicated-strict --source-map --dns-verify 2>$tmpfile || exit 1
 
 # Only commit if domain files actually changed (not just submodule bump)
