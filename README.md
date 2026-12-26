@@ -60,3 +60,11 @@ disposable domains the contributing source lists.
 
 * [TXT](https://disposable.github.io/disposable-email-domains/domains_forwarding.txt): `https://disposable.github.io/disposable-email-domains/domains_forwarding.txt`
 * [JSON](https://disposable.github.io/disposable-email-domains/domains_forwarding.json): `https://disposable.github.io/disposable-email-domains/domains_forwarding.json`
+
+### Deprecated: domains_legacy.txt
+
+`domains_legacy.txt` is a leftover artifact frozen since January 2018 - it
+is not regenerated and not updated by the daily runs. Entries may be stale
+or long-removed false positives. Do not use it; use `domains.txt` instead.
+The file remains published only for backwards compatibility with consumers
+that still reference it.
