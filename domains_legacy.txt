@@ -740,7 +740,6 @@ boxmail.co
 boxtemp.com.br
 box.yadavnaresh.com.np
 bqm2dyl.com
-brainonfire.net
 brandallday.net
 brasx.org
 breadtimes.press
@@ -962,7 +961,6 @@ coldmail.ga
 coldmail.gq
 coldmail.ml
 colorweb.cf
-com.ar
 combustore.co
 come-on-day.pw
 comeonday.pw
@@ -3378,7 +3376,6 @@ nuprice.co
 nurdea.com
 nurdea.net
 nurfuerspam.de
-nus.edu.sg
 nut.cc
 nut-cc.nut.cc
 nutcc.nut.cc
@@ -3892,7 +3889,6 @@ rtotlmail.net
 rtrtr.com
 rtskiya.xyz
 rudymail.ml
-ruffrey.com
 ruggedinbox.com
 rumgel.com
 runi.ca
@@ -4050,7 +4046,6 @@ shitmail.de
 shitmail.me
 shitmail.org
 shitposting.agency
-shitware.nl
 shmeriously.com
 shockinmytown.cu.cc
 shonky.info
@@ -4066,7 +4061,6 @@ shuffle.email
 shurs.xyz
 shut.name
 shut.ws
-sibmail.com
 sicamail.ga
 sidamail.ga
 sify.com
@@ -5150,9 +5144,6 @@ xprice.co
 xrho.com
 xtrars.ml
 xv9u9m.com
-xwaretech.com
-xwaretech.info
-xwaretech.net
 xww.ro
 xx-9.tk
 xxhamsterxx.ga
